@@ -6,8 +6,7 @@ Die Course App ist eine Mini-Webanwendung, mit der du Kurse ansehen und interess
 
 Windows (PowerShell):
 
-```
-powershell
+```powershell
 cd backend
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
