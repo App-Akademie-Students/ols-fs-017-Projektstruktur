@@ -6,7 +6,8 @@ Die Course App ist eine Mini-Webanwendung, mit der du Kurse ansehen und interess
 
 Windows (PowerShell):
 
-```powershell
+```
+powershell
 cd backend
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -31,7 +32,7 @@ python -c "import course_app; print(course_app.__file__)"
 
 
 ## Verzeichnisstruktur
-
+```
 course-app/
 ├── README.md
 ├── AGENTS.md
@@ -81,3 +82,31 @@ course-app/
         ├── main.tsx
         ├── App.tsx
         └── api.ts
+
+```
+## pyproject.toml
+```
+[project]
+name = "course-app"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "sqlalchemy>=2.0",
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "httpx>=0.27"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+```
+
