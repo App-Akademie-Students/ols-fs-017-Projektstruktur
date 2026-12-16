@@ -70,3 +70,15 @@ Wiederholung. Eine unbekannte Kurs-ID liefert 404.
 Dokumentiere den Vertrag in docs/api-contract.md für die spätere Java-Version.
 Prüfe mit einem API-Integrationstest, dass ein PUT im folgenden GET sichtbar ist.
 ```
+
+### 6 · Frontend
+
+```
+Schritt 6 Frontend
+Erstelle in frontend/ die Course App mit React, TypeScript und Vite.
+Zeige links den Kurskatalog und rechts die Merkliste. Der Klick auf „Merken“
+fügt den Kurs hinzu und aktualisiert beide Ansichten.
+
+Bündele die Aufrufe in src/api.ts und leite /api über den Vite-Proxy an
+FastAPI auf Port 8000 weiter. Ergänze die Start- und Build-Befehle im README.
+Führe den Build aus und prüfe den Ablauf „Kurs merken“ im Browser.
