@@ -10,6 +10,7 @@ import lombok.Setter;
 
 @Entity
 @Table(name = "courses")
+
 @Getter
 @Setter
 @NoArgsConstructor
