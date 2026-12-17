@@ -33,7 +33,12 @@ build/
 .vscode/
 
 ### H2 local database files ###
-/data/
+/backend/data/
 *.mv.db
 *.trace.db
 *.lock.db
+
+### Frontend (Vite) ###
+node_modules/
+frontend/dist/
+*.tsbuildinfo

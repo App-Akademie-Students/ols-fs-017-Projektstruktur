@@ -30,6 +30,24 @@ python -c "import course_app; print(course_app.__file__)"
 
 
 
+## Anwendung starten
+
+Backend (Terminal 1, aus `backend/` mit aktiver `.venv`, Port 8000):
+
+```bash
+python -m uvicorn course_app.main:app --port 8000
+```
+
+Frontend (Terminal 2, aus `frontend/`, Port 5173):
+
+```bash
+npm ci          # einmalig; beim ersten Anlegen: npm install
+npm run dev     # Dev-Server, leitet /api per Vite-Proxy an http://localhost:8000
+npm run build   # Typprüfung (tsc) und Produktions-Build nach frontend/dist
+```
+
+Danach im Browser <http://localhost:5173> öffnen. Ein anderes Backend-Ziel lässt sich über die Umgebungsvariable `API_PROXY_TARGET` setzen.
+
 ## Verzeichnisstruktur
 ```
 course-app/
@@ -80,7 +98,8 @@ course-app/
     └── src/
         ├── main.tsx
         ├── App.tsx
-        └── api.ts
+        ├── api.ts
+        └── styles.css
 
 ```
 ## pyproject.toml

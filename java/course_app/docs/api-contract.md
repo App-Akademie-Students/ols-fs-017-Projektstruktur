@@ -53,7 +53,7 @@ Löschen von Merkeinträgen, Paginierung, Authentifizierung.
 
 ## Durch Tests geprüfte Vertragsregeln (Java)
 
-`src/test/java/com/example/course_app/api/ApiContractTest.java` (HTTP, MockMvc, H2 im Arbeitsspeicher):
+`backend/src/test/java/com/example/course_app/api/ApiContractTest.java` (HTTP, MockMvc, H2 im Arbeitsspeicher):
 
 | Regel | Test |
 |-------|------|
