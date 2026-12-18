@@ -51,3 +51,32 @@ ausgeführten Prüfungen mit ihrem Ergebnis.
 - `npm run build` (tsc + vite build): success.
 - Via Vite dev proxy (`127.0.0.1:5173/api`, backend started from `backend/`): GET courses -> catalog; PUT bookmarks/1 -> 204; GET bookmarks -> `[{"course_id":1,...}]`; still present after backend restart.
 - Browser check (UI click, reload): not run, see note.
+
+## Prompt 2
+
+```text
+Versuche jetzt Schritt 2 nochmal.
+```
+
+### Checks
+- Template files now filled; copied to `frontend/` (see Notes above).
+
+## Prompt 3
+
+```text
+prüfe, ob diese punkte erfüllt sind: (Schritte 3, 4, 5 des Auftrags aus Prompt 1)
+```
+
+### Checks
+- Step 3 fulfilled. Step 4 partly: `AGENTS.md`, `CLAUDE.md`, `README.md` were in the repository root, not in `java/course_app`. Step 5 partly: no browser tool, so the UI check is missing. Log lacked follow-up prompts.
+
+## Prompt 4
+
+```text
+ja
+```
+
+(Answer to: move `AGENTS.md`, `CLAUDE.md`, `README.md` to `java/course_app`, add follow-up prompts, rerun Maven tests.)
+
+### Notes
+- `AGENTS.md` and `CLAUDE.md` moved with `git mv` to `java/course_app`. The Java README text moved to `java/course_app/README.md`; the root `README.md` keeps the overview of all three variants and links to it (Python and Next.js sections stay there).
