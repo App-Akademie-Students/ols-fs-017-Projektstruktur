@@ -1,6 +1,7 @@
 import type { DatabaseSync } from "node:sqlite";
-import { BOOKMARKS_TABLE_SQL } from "../bookmarks/bookmark.ts";
-import { COURSES_TABLE_SQL, SAMPLE_COURSES } from "../catalog/course.ts";
+import { BOOKMARKS_TABLE_SQL } from "../bookmarks/schema.ts";
+import { COURSES_TABLE_SQL } from "../catalog/schema.ts";
+import { SAMPLE_COURSES } from "../catalog/seed.ts";
 import { DB_PATH, openDatabase } from "./database.ts";
 
 export function initDatabase(db: DatabaseSync): void {

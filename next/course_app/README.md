@@ -47,3 +47,29 @@ npm run db:init
 - Der Befehl ist idempotent: Er legt die Tabellen `courses` und `bookmarks` nur an, wenn sie fehlen, und fügt Kurse nur ein, wenn ihre `id` noch nicht existiert. Mehrfaches Ausführen erzeugt keine Duplikate.
 - Die Datei liegt unter `data/course_app.db` (lokal, per `.gitignore` ausgeschlossen). Mit der Umgebungsvariable `COURSE_APP_DB` lässt sich ein anderer Pfad setzen.
 - `bookmarks.course_id` ist Primärschlüssel und Fremdschlüssel auf `courses.id` (`PRAGMA foreign_keys = ON` wird bei jeder Verbindung gesetzt).
+
+## Starten
+
+Einmalig die Datenbank anlegen, danach den Server starten (Node.js 24 oder neuer):
+
+```bash
+npm install
+npm run db:init   # Schema und Beispieldaten, mehrfach ausführbar
+```
+
+Entwicklung:
+
+```bash
+npm run dev       # http://localhost:3000
+```
+
+Produktionsbuild:
+
+```bash
+npm run build
+npm run start     # http://localhost:3000
+```
+
+Weitere Befehle: `npm test` (Unit- und Repository-Tests), `npm run lint`.
+
+Die Startseite zeigt den Kurskatalog und die Merkliste. Die REST-Schnittstelle liegt unter `/api/courses`, `/api/bookmarks` und `PUT /api/bookmarks/{courseId}`.
