@@ -27,3 +27,5 @@ npm run dev
 Tests und Build: `.\mvnw.cmd test` bzw. `./mvnw test` in `backend/`, `npm run build` in `frontend/`.
 
 Das Backend läuft unter [http://localhost:8080](http://localhost:8080). Der Vite-Entwicklungsserver leitet `/api` an `http://127.0.0.1:8080` weiter. Ein anderes Ziel setzt du mit `API_PROXY_TARGET` (PowerShell: `$env:API_PROXY_TARGET="http://127.0.0.1:9090"`, bash: `API_PROXY_TARGET=http://127.0.0.1:9090 npm run dev`). In VS Code kannst du die Anwendung auch über das **Spring Boot Dashboard** starten, wenn das **Extension Pack for Java** und das **Spring Boot Extension Pack** installiert sind.
+
+
