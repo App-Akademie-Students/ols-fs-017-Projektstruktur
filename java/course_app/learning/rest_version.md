@@ -1,3 +1,9 @@
+# Rest versionieren
+
+
+
+
+
 Seit **Spring Boot 4 mit Spring Framework 7** lässt sich die API-Versionierung direkt über die Mapping-Annotationen und eine zentrale Konfiguration realisieren.
 
 Nehmen wir unsere Course-App mit zwei API-Versionen:
